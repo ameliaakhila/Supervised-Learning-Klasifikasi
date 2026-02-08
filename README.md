@@ -210,7 +210,7 @@ conda install pandas numpy scikit-learn matplotlib seaborn jupyter
 2. Klik `File` → `Open Folder`
 3. Navigasi ke folder project: 
    ```
-   C:\Users\ASUS\Documents\MY WEB\LEARNING\Dicoding\PIJAK BY IBM\
+   C:\
    Belajar Machine Learning untuk Pemula\Supervised Learning - Klasifikasi
    ```
 4. Klik `Select Folder`
