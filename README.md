@@ -2,21 +2,6 @@
 
 Proyek Machine Learning ini menganalisis perilaku pelanggan dan memprediksi kemungkinan churn (pelanggan meninggalkan layanan) menggunakan berbagai algoritma klasifikasi.
 
----
-
-## 📋 Daftar Isi
-
-1. [Deskripsi Project](#deskripsi-project)
-2. [Deskripsi Dataset](#deskripsi-dataset)
-3. [Feature Engineering](#feature-engineering)
-4. [Model Algoritma](#model-algoritma)
-5. [Hasil Prediksi & Evaluasi](#hasil-prediksi--evaluasi)
-6. [Instalasi & Persiapan](#instalasi--persiapan)
-7. [Cara Menjalankan di VSCode](#cara-menjalankan-di-vscode)
-8. [Struktur Folder](#struktur-folder)
-9. [Kesimpulan](#kesimpulan)
-
----
 
 ## 🎯 Deskripsi Project
 
