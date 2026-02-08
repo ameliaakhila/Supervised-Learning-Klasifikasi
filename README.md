@@ -210,8 +210,7 @@ conda install pandas numpy scikit-learn matplotlib seaborn jupyter
 2. Klik `File` → `Open Folder`
 3. Navigasi ke folder project: 
    ```
-   C:\
-   Belajar Machine Learning untuk Pemula\Supervised Learning - Klasifikasi
+   C:\Supervised Learning - Klasifikasi/nama-notebooknya.ipynb
    ```
 4. Klik `Select Folder`
 
